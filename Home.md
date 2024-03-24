@@ -1,5 +1,7 @@
 四方聚合支付是一款基于Fastadmin的聚合支付系统，主要使用技术栈：THINPHP5 + VUE + Require.js + Redis + Mysql 客户目前最高5分钟1800单无任何压力。
 测试环境并发能达到1分钟2000单。
+## 技术咨询：[飞机电报直达](https://t.me/qinghe845)
+
 订单列表加载订单40万订单330毫秒加载完毕。丝滑的很！
 ![today](https://github.com/hexier/sifang/assets/7741517/8c874092-18ba-4813-b597-c69a31c9f7e1)
 
