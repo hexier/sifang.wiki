@@ -20,6 +20,8 @@
 有不会的都可以在这里找到答案。看好标题，注意细节
 对照右侧菜单进行查看。
 
+100W订单每页25条 加载只要1秒
+![image](https://github.com/hexier/sifang/assets/7741517/ccdb99d5-a3ca-4cae-8cda-6af26790ea7e)
 
 
 轻松对接各大包网：KY,Leg,VG,MT,FG,美博,万博,优博,大发,奇迹 PG,AG,MG,JDB,BBIN,FG,OB,DG GPK GT等各大包网
