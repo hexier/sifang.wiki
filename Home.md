@@ -40,6 +40,7 @@ EDGE浏览器和GOOGLE浏览器 都是类似的
 按照次序依次按下ctrl+shift+del（最后要3个键都是按住状态）就会弹出一个框
 EDGE浏览器注意要跟我一样去选择
 ![image](https://github.com/user-attachments/assets/cd217dc2-7b44-433c-8183-973964bb92e7)
+
 GOOGLE浏览器
 ![image](https://github.com/user-attachments/assets/bfc09958-6a4f-4a2f-937e-7e49f8e3c343)
 
