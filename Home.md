@@ -42,7 +42,8 @@ EDGE浏览器注意要跟我一样去选择
 ![image](https://github.com/user-attachments/assets/cd217dc2-7b44-433c-8183-973964bb92e7)
 
 GOOGLE浏览器
-![image](https://github.com/user-attachments/assets/bfc09958-6a4f-4a2f-937e-7e49f8e3c343)
+![image](https://github.com/user-attachments/assets/b3840f90-25af-4bb4-a5b8-5b92f514cd98)
+
 
 # 四方是什么？
 你可以这样理解：
